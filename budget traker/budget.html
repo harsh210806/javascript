@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="budget.css">
+    <script src="budget.js"></script>
+</head>
+<body>
+    <div class="box">
+        <h1 style="background-color: lightseagreen;">Budget Tracker</h1>
+        <p>YOUR BALANCE</p>
+        <h1 class="mar" id="t">00</h1>
+ 
+     <div class="main">
+        <div class="row">
+            <div class="in">
+                <h6>INCOME</h6>
+                <h3 style="color: green;" id="i">00Rs</h3>
+            </div>
+            <div class="ex">
+                <h6>EXPENSE</h6>
+                <h3 style="color: red;" id="e">00Rs</h3>
+            </div>
+        </div>
+     </div>
+
+     <div class="history">
+        <h3>History</h3>
+        <div class="line"></div>
+        <ul id="ul">
+
+        </ul>
+     </div>
+
+     <div class="three">
+      
+     </div>
+
+     <div class="add">
+        <h3>Add New Transaction</h3>
+        <div class="line"></div>
+        <p>Name</p>
+        <input type="text" id="name" placeholder="Enter name of transaction...">
+        <p>Amount</p>
+        <input type="text" id="amount" placeholder="Enter Amount...">
+       
+     </div>
+
+     <button class="btn" onclick="BT()">Add Transaction</button>
+
+     
+
+
+
+    </div>
+
+    
+    
+</body>
+</html>

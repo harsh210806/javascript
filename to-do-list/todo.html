@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To do list</title>
+    <link rel="stylesheet" href="todo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="todo.js"></script>
+</head>
+
+<body>
+
+    <div class="list">
+
+    <h1>To-Do-List</h1>
+    <button class="btn" onclick="openform()">Add Task</button>
+
+    <div class="box">
+        <div class="one">
+            <h2 class="h2" id="name">Member Name</h2>
+        </div>
+        <div class="two">
+            <h2 class="h2" id="task">Task Description</h2>
+        </div>
+        <div class="three">
+            <h2 class="h2" id="priority">Priority</h2>
+        </div>
+        <div class="four">
+            <h2 class="h2" id="duedate">Duedate</h2>
+        </div>
+        <div class="five">
+            <h2 class="h2" id="action">Action</h2>
+        </div>
+    </div>
+
+    <div class="form" id="hiddenform">
+        <div class="main">
+            <i class="fa-solid fa-xmark" style="display: flex;justify-content: end;" onclick="closeform()" ></i>
+            <label>Member Name:-</label>
+            <input type="text" id="membername" name="Member Name" />
+            <label>Task Description:-</label>
+            <input type="text" id="taskdescription" name="Task Description" />
+            <label>Priority:-</label>
+            <select name="" id="priority">
+                <option value="" class="select">select</option>
+                <option id="high">High Priority</option>
+                <option id="medium">Medium Priority</option>
+                <option id="low">Low Priority</option>
+            </select>
+            <label>Date:-</label>
+            <input type="date" id="date" name="date" />
+
+            <div class="btns">
+                <button class="btn1" id="addtask" onclick="addtolist()">Add to list</button>
+                <button class="btn2" id="clear">Clear</button>
+            </div>
+
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+</body>
+
+</html>

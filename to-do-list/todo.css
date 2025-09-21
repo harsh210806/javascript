@@ -1,0 +1,63 @@
+.list{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn{
+    height: 40px;
+    width: 120px;
+    font-size: large;
+    background-color: gray;
+    color: white;
+    border-radius: 10px;
+}
+
+.box{
+    border: 5px solid skyblue;
+    height: 60px;
+    width: 850px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 10px;
+    background-color: bisque;
+}
+
+input,select{
+    height: 20px;
+    width: 300px;
+}
+
+.form{
+    border: 2px solid gray;
+    height: 300px;
+    width: 360px;
+    border-radius:10px;
+    padding: 20px;
+    background-color: skyblue;
+    display: none;
+    
+}
+
+.main{
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.btns{
+    height: 24px;
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    gap: 15px; 
+    border: none;
+} 
+
+label{
+    font-weight: bold;
+}
+
+
